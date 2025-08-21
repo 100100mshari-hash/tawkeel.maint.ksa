@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>توكيل للصيانة والخدمات الفنية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<style>
+/* ====== عام ====== */
+body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    background-color: #f4f6f8;
+    color: #333;
+}
+/* ====== الهيدر ====== */
+header {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url('https://images.unsplash.com/photo-1581091012184-fac39e2a939f?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+    overflow: hidden;
+}
+header::after {
+    content: "";
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.5);
+}
+header img {
+    max-width: 120px;
+    margin-bottom: 20px;
+    z-index: 2;
+    animation: bounce 2s infinite;
+}
+header h1 {
+    font-size: 3em;
+    margin: 0;
+    z-index: 2;
+    animation: fadeInDown 2s;
+}
+header p {
+    font-size: 1.3em;
+    margin-top: 10px;
+    z-index: 2;
+    animation: fadeInUp 2s;
+}
+@keyframes bounce { 0%,100%{transform:translateY(0);}50%{transform:translateY(-15px);} }
+@keyframes fadeInDown { from{opacity:0; transform:translateY(-30px);} to{opacity:1; transform:translateY(0);} }
+@keyframes fadeInUp { from{opacity:0; transform:translateY(30px);} to{opacity:1; transform:translateY(0);} }
+
+/* ====== الحاوية الرئيسية ====== */
+main {
+    max-width: 1000px;
+    margin: -60px auto 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+section { margin-bottom: 40px; }
+h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    position: relative;
+}
+h2::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background: #007bff;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    border-radius: 2px;
+}
+/* ====== القوائم ====== */
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+ul li {
+    background: #f1f1f1;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 10px;
+    flex: 1 1 200px;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: default;
+}
+ul li i {
+    color: #28a745;
+    margin-left: 10px;
+    font-size: 1.5em;
+    transition: transform 0.3s;
+}
+ul li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+ul li:hover i { transform: rotate(20deg) scale(1.2); }
+
+/* ====== الأزرار ====== */
+.contact a {
+    color: #fff;
+    background-color: #28a745;
+    padding: 12px 25px;
+    margin: 10px 10px 10px 0;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.contact a:hover { background-color: #218838; }
+
+/* ====== الخريطة ====== */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* ====== Footer ====== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e9ecef;
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* ====== متجاوب ====== */
+@media (max-width: 768px) {
+    header h1 { font-size: 2em; }
+    header p { font-size: 1em; }
+    ul li { flex: 1 1 100%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://via.placeholder.com/120x120.png?text=Logo" alt="شعار الشركة">
+    <h1>توكيل للصيانة والخدمات الفنية</h1>
+    <p>شريككم الموثوق في الصيانة والدعم الفني</p>
+</header>
+
+<main>
+<section>
+    <h2>نبذة عنا</h2>
+    <p>تأسست توكيل للصيانة والخدمات الفنية لدعم الشركات والمجمعات والمصانع من خلال توفير حلول صيانة شاملة. نؤمن بأن نجاح أي منشأة يعتمد على التشغيل المستمر والفعال لبنيتها التحتية. لذلك، نقدم عقود صيانة مرنة وخدمات طوارئ على مدار الساعة.</p>
+</section>
+
+<section>
+    <h2>خدماتنا</h2>
+    <ul>
+        <li><i class="fas fa-tools"></i> صيانة السباكة والكهرباء</li>
+        <li><i class="fas fa-hammer"></i> أعمال الحدادة</li>
+        <li><i class="fas fa-sync-alt"></i> عقود الصيانة الوقائية والدورية</li>
+        <li><i class="fas fa-bolt"></i> خدمات طوارئ على مدار الساعة</li>
+    </ul>
+</section>
+
+<section>
+    <h2>لماذا نحن؟</h2>
+    <ul>
+        <li><i class="fas fa-clock"></i> استجابة سريعة وخدمة طوارئ على مدار الساعة</li>
+        <li><i class="fas fa-user-cog"></i> فريق متخصص من السباكين والكهربائيين وعمال المعادن</li>
+        <li><i class="fas fa-file-alt"></i> تقارير صيانة دورية وشفافية في التكاليف</li>
+        <li><i class="fas fa-handshake"></i> عقود مرنة مصممة خصيصًا لتلبية احتياجاتكم</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2>تواصل معنا</h2>
+    <p>الموقع: الرياض - المملكة العربية السعودية</p>
+    <p>الهاتف: 0507275680</p>
+    <p>البريد الإلكتروني: tawkeel.maint.ksa@gmail.com</p>
+    <a href="tel:0507275680">📞 اتصل بنا</a>
+    <a href="mailto:tawkeel.maint.ksa@gmail.com">✉ أرسل بريد</a>
+
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.123456789!2d46.675!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f00c123456789%3A0xabcdef1234567890!2sRiyadh%2C%20Saudi%20Arabia!5e0!3m2!1sar!2sar!4v1692624000000!5m2!1sar!2sar" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</section>
+</main>
+
+<footer>
+&copy; 2025 توكيل للصيانة والخدمات الفنية | جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
